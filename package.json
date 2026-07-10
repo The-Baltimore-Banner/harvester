@@ -82,7 +82,7 @@
     "express-http-proxy": "^1.6.0",
     "googleapis": "^52.1.0",
     "helmet": "^4.4.1",
-    "http-proxy-middleware": "^1.0.6",
+    "http-proxy-middleware": "^2.0.10",
     "jsonwebtoken": "^8.5.1",
     "marked": "^4.0.1",
     "mini-css-extract-plugin": "^0.9.0",
